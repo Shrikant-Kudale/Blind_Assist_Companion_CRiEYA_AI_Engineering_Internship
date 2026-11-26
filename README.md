@@ -143,8 +143,8 @@ This project was built with passion by **NeuroEdge**:
 
 ## 📬 Contact the Author
 
-👨‍💻 **Author**: Samarth Kale  
-📧 **Email**: [samarthkale1098@gmail.com](mailto:samarthkale1098@gmail.com)  
-💼 **LinkedIn**: [LinkedIn profile](https://www.linkedin.com/in/samarthkale5556)  
-🌐 **Portfolio**: [samarthkale.dev](https://samarthkale.dev)  
-🐙 **GitHub**: [@SamarthKale5556](https://github.com/SamarthKale5556)
+👨‍💻 **Co-Author**: Samarth Kale  
+📧 **Email**: [shrikant.kudale05@gmail.com](mailto:shrikant.kudale05@gmail.com)  
+💼 **LinkedIn**: [LinkedIn profile](https://www.linkedin.com/in/shrikant-kudale)  
+🌐 **Portfolio**: [shrikantkudale.is-a.dev](https://shrikantkudale.is-a.dev/)  
+🐙 **GitHub**: [@Shrikant-Kudale](https://github.com/Shrikannt-Kudale)

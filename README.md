@@ -143,7 +143,7 @@ This project was built with passion by **NeuroEdge**:
 
 ## 📬 Contact the Author
 
-👨‍💻 **Co-Author**: Samarth Kale  
+👨‍💻 **Co-Author**: Shrikant Subhash Kudale  
 📧 **Email**: [shrikant.kudale05@gmail.com](mailto:shrikant.kudale05@gmail.com)  
 💼 **LinkedIn**: [LinkedIn profile](https://www.linkedin.com/in/shrikant-kudale)  
 🌐 **Portfolio**: [shrikantkudale.is-a.dev](https://shrikantkudale.is-a.dev/)  
